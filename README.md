@@ -28,11 +28,14 @@ If water filled the Pound it would spill first to the north-east, at Pound Gap (
 
 ## How it was made
 
-1. **The sheet.** Parachilna SH54-13, found in Geoscience Australia's AUSTopo index. `scripts/get_sheet.sh` downloads the GeoPDF; it is not copied here (17 MB).
-2. **The place.** Plotlay's Any place in 3D as a landscape, 15 km each way from 31.558 S, 138.572 E.
-3. **The overlay.** Add overlay with the GeoPDF, which lands where its own map information says (GDA2020 / MGA zone 54), and Part in view for the 32 km round the Pound, about 8 m of ground a pixel.
-4. **On the ground.** In the 3D view, the sheet chosen beside Then and now, as the whole drawing. Heights x2.
-5. **The figures.** `python3 scripts/figures.py` reads the terrain tiles the 3D view reads and writes `data/numbers.json`. `notebook.ipynb` shows them.
+Every step is in the Plotlay app. An AI agent does the same through Plotlay's connector with `place_in_3d`, `import_file`, `set_ground_drawing_3d`, `set_ground_3d`, `ground_heights`, `set_ground_labels_3d`, `make_tour`, `tour_video` and `sheet_on_table`.
+
+1. **The place.** Any place in 3D as a landscape, 15 km round 31.558 S, 138.572 E, Paper.
+2. **The sheet.** Parachilna SH54-13, found in Geoscience Australia's AUSTopo index. `scripts/get_sheet.sh` downloads the GeoPDF; it is not copied here (17 MB). Overlay, Drawing or image file, and Part for the 3D place. It lands where its own map information says (GDA2020 / MGA zone 54).
+3. **On the ground.** In 3D, Show: the sheet beside Then and now, Whole drawing, and Heights x2.
+4. **The figures.** More, Ground heights, with It is a ring ticked, reads the floor, the crest and the lowest way out. `python3 scripts/figures.py` reads the same terrain tiles and writes `data/numbers.json`. `notebook.ipynb` shows them.
+5. **The video.** Tour, New tour from this view, then 3D video.
+6. **On a table.** More, Map on a table, for the AR model.
 
 ## Files
 
